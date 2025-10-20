@@ -115,7 +115,7 @@ Eres libre de usar, modificar y compartir el código con fines educativos citand
 ## ❤️ Autoría
 
 **Desarrollado por:**  
-👩‍🏫 *Patricia Nataly Constante Procel*  
+👩‍🏫 *Patricia Constante*  
 Proyecto: *KALÚ STEAM – Educación tecnológica accesible*   
 
 
