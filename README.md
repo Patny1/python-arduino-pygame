@@ -1,6 +1,6 @@
 # 🧠 Simulador de Dron STEAM con Control de Potenciómetro
 
-Este proyecto implementa un **simulador interactivo de dron en 2D** desarrollado en **Python** con **Pygame**, pensado para actividades educativas **STEAM**.  
+Este proyecto implementa un **simulador interactivo de dron en 2D** desarrollado en **Python** la primera opción con **Pygame** y la segunda con **Vpython**, pensado para actividades educativas **STEAM**.  
 El dron ajusta su altitud en función del valor leído desde un **potenciómetro conectado a un microcontrolador (Arduino)** o, en su defecto, funciona en **modo DEMO** con valores simulados.
 
 ---
@@ -20,7 +20,7 @@ El dron ajusta su altitud en función del valor leído desde un **potenciómetro
 - 🐍 **Python 3.8 o superior**
 - 📦 **Librerías necesarias:**
   ```bash
-  pip install pygame pyserial
+  pip install pygame pyserial vpython
 
 
 
@@ -88,9 +88,11 @@ Este proyecto es ideal para **introducir a los estudiantes en el control básico
 
 ## 📚 Capturas o demostraciones
 
-
+Dron1
 📷 <img width="1407" height="1093" alt="image" src="https://github.com/user-attachments/assets/54eb78c0-27aa-47fd-8379-951b1d1c3793" />
 
+Dron3D
+📷 <img width="1608" height="1100" alt="image" src="https://github.com/user-attachments/assets/b28129b2-6533-4094-a41a-2a4b7075e199" />
 
 
 ---
@@ -98,7 +100,7 @@ Este proyecto es ideal para **introducir a los estudiantes en el control básico
 ## 🧩 Créditos y contexto educativo
 
 Desarrollado como parte de las actividades **STEAM educativas** del proyecto  
-**[KALÚ STEAM](https://github.com/kalusteam)** — orientado al aprendizaje accesible de robótica y tecnología creativa.  
+**[KALÚ STEAM](https://linktr.ee/kalu_aprende)** — orientado al aprendizaje accesible de robótica y tecnología creativa.  
 Promueve la integración de **ciencia, tecnología, ingeniería, arte y matemáticas** en entornos inclusivos de aprendizaje.
 
 ---
